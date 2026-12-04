@@ -46,5 +46,5 @@ expor na LAN, aponte os dois para o IP/host da máquina e ajuste os *redirect UR
 
 ## Onde roda
 
-Implantado no servidor de teste 192.168.0.115 como `~/camunda-sm` (sobre Podman, docker-compose
+Implantado no servidor de teste 192.168.68.53 como `~/camunda-sm` (sobre Podman, docker-compose
 v2 pelo socket). Substitui o Camunda basic (`~/camunda`, aposentado) como alvo OIDC.
